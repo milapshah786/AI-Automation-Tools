@@ -10,9 +10,7 @@ Choose a case study to see how a security team reaches a decision.
 |---|---|---|
 | [PhishLight](https://milapshah786.github.io/AI-Automation-Tools/phishlight.html) | Should finance verify a supplier request? | Sender identity, authentication context and link review |
 | [VulnShield](https://milapshah786.github.io/AI-Automation-Tools/vulnshield.html) | Which advisory needs review? | [Extension screenshot](vulnshield.png) and a triage workflow |
-| [PwnAgent](https://milapshah786.github.io/AI-Automation-Tools/pwnagent.html) | Is a reported fix ready for sign-off? | Interactive comparison of a ticket and an independent retest |
 
-The PwnAgent page is an independent reporting review. [Software attribution](ATTRIBUTION.md). This repository contains case studies only.
 
 
 ## More work
