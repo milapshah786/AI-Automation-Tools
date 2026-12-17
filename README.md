@@ -16,3 +16,7 @@ Choose a case study to see how a security team reaches a decision.
 ## More work
 
 [Compliance](https://milapshah786.github.io/Compliance-GRC/) · [VAPT](https://milapshah786.github.io/VAPT-Portfolio/) · [AI/LLM](https://milapshah786.github.io/AI-LLM-Security-Testing/)
+
+## Expanded project library
+
+[View the detailed Security Automation case studies](https://milapshah786.github.io/AI-Automation-Tools/#library). Each entry distinguishes original source evidence from illustrative acceptance criteria, and records control objectives, potential assessment challenges and recommended defensive resolutions. No new client results or independent retest outcomes are claimed.
